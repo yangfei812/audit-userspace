@@ -621,7 +621,7 @@ static int setopt(int count, int lineno, char *vars[])
         switch (c) {
         case 'h':
 		usage();
-		retval = -1;
+		retval = -2;
 		break;
 	case 'i':
 		ignore = 1;
